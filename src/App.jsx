@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import ClockComponent from './components/ClockComponent'
 
 function App() {
   const [minutes, setMinutes] = useState(0)
@@ -43,6 +44,9 @@ function App() {
         <button type="button" onClick={handleStartTimer}>Start TImer</button>
         <button type="button" onClick={handlePauseTimer}>Pause TImer</button>
         <button type="button" onClick={handleResetTimer}>Reset TImer</button>
+
+        {/* second component of digital clock */}
+        <ClockComponent />
     </>
   )
 }
